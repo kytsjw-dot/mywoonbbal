@@ -1,0 +1,5 @@
+{
+  "name": "천기누설 (Cheon-gi-nu-seol) - Mystical Fortune Teller",
+  "description": "A high-end, spiritual fortune-telling application that uses the Gemini API to interpret the heavens based on your name and birth date.",
+  "requestFramePermissions": []
+}
